@@ -4,7 +4,7 @@
 
 ## Post FX
 
-![FX browser and shuffle controls](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/fx-shuffle.png)
+![FX browser and shuffle controls](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/fx-shuffle-wormhole.png)
 
 The current library has **39 effects**, grouped into Distort, Feedback, Colour, Stylize, Glow & Blur, and Lens & Retro. Enable a pass, open its controls, and start with a small amount or mix where available. Several strong passes can compound.
 
@@ -16,7 +16,7 @@ The [Post FX Reference](https://github.com/aivrar/psychedelia-studio/wiki/Post-F
 
 ## Overlays
 
-![Overlay controls](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/overlays.png)
+![Overlay controls](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/overlays-kaleidoscope.png)
 
 The **22 overlays** are grouped into Light Show, Shapes, Atmosphere, and Audio & Text. They include light/strobe accents, lasers, stage effects, particles, graphical shapes, spectrum displays, text, and image layers.
 

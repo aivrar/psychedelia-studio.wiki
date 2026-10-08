@@ -39,21 +39,21 @@ The five additional scene samples above use their default base controls at the s
 
 ## Interface screenshots
 
-All interface captures use a **1600×1000** viewport. Click an image link for full size.
+All interface captures use a **1600×1000** viewport. The examples vary across Mandelbulb Flight, Recursive Cathedral, Glow Lab, Kaleidoscope, Golden Hour Clouds, Nebula, Crystal Geode, Planet Sunrise, Liquid Chrome, and Menger Citadel. Click an image link for full size.
 
 | Workflow | Image |
 | --- | --- |
-| Main workspace and effect controls | [Studio overview](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/studio-overview.png) |
-| Dedicated MP4 render and output settings | [Render MP4](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/render-mp4.png) |
-| FX browser and shuffle controls | [FX shuffle](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/fx-shuffle.png) |
-| Overlay browser | [Overlays](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/overlays.png) |
-| Studio Music | [Audio studio](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/audio-studio.png) |
-| Mixer | [Music mixer](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/music-mixer.png) |
-| Audio Source | [Source controls](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/audio-source.png) |
-| Beat Reactor | [Global style and meters](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/beat-reactor.png) |
-| Fine Tune | [Reaction and timing controls](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/beat-fine-tune.png) |
-| Effect links | [Parameter links](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/parameter-links.png) |
-| Named setup | [Saved setups](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/saved-setups.png) |
+| Main workspace and effect controls | [Studio overview](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/studio-overview-mandelbulb.png) |
+| Dedicated MP4 render and output settings | [Render MP4](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/render-mp4-cathedral.png) |
+| FX browser and shuffle controls | [FX shuffle](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/fx-shuffle-wormhole.png) |
+| Overlay browser | [Overlays](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/overlays-kaleidoscope.png) |
+| Studio Music | [Audio studio](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/audio-studio-clouds.png) |
+| Mixer | [Music mixer](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/music-mixer-chrome.png) |
+| Audio Source | [Source controls](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/audio-source-planet.png) |
+| Beat Reactor | [Global style and meters](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/beat-reactor-nebula.png) |
+| Fine Tune | [Reaction and timing controls](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/beat-fine-tune-nebula.png) |
+| Effect links | [Parameter links](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/parameter-links-geode.png) |
+| Named setup | [Saved setups](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/saved-setups-citadel.png) |
 | Timeline sequencing | [Timeline](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/timeline.png) |
 | Embedded shader editor | [Shadertoy Lab](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/shadertoy-lab.png) |
 
