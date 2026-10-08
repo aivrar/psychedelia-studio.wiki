@@ -1,0 +1,1 @@
+[Psychedelia Studio](https://github.com/aivrar/psychedelia-studio/wiki/Home) · [Quick Start](https://github.com/aivrar/psychedelia-studio/wiki/Quick-Start) · [Troubleshooting](https://github.com/aivrar/psychedelia-studio/wiki/Performance-and-Troubleshooting) · Project by [aivrar](https://github.com/aivrar)
