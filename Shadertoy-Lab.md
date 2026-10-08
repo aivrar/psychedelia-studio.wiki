@@ -1,5 +1,3 @@
-# Shadertoy Lab
-
 Shadertoy Lab is an embedded editor and host for Shadertoy-style `mainImage` shaders, with Common, Image, and Buffer A–D passes. It includes guided templates, a local project library, JSON import/export, and optional public API import.
 
 ![Shadertoy Lab beginner controls](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/shadertoy-lab.png)

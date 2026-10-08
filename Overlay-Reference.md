@@ -1,5 +1,3 @@
-# Overlay Reference
-
 [How to use FX and overlays](https://github.com/aivrar/psychedelia-studio/wiki/FX-and-Overlays) · [Smart Shuffle](https://github.com/aivrar/psychedelia-studio/wiki/Smart-Shuffle)
 
 Generated from the running app by `node tools/build-wiki-reference.mjs`. Values are base defaults, before presets or audio modulation. Select values are zero-based indices in saved data; the UI shows labels. Ranges use the app’s stored units; controls marked as percentages may display a scaled value.

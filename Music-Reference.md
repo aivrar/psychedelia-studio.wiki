@@ -1,5 +1,3 @@
-# Music Reference
-
 [Studio workflow and audio sources](https://github.com/aivrar/psychedelia-studio/wiki/Audio-and-Studio-Music)
 
 ## Genres

@@ -1,5 +1,3 @@
-# Quick Start
-
 ## Run the app
 
 [Open the live studio](https://aivrar.github.io/psychedelia-studio/) to try it immediately. To run a local copy, follow the steps below.

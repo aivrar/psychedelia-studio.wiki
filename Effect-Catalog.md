@@ -1,5 +1,3 @@
-# Effect Catalog
-
 Generated from the running app by `node tools/build-wiki-reference.mjs`. Values are base defaults, before presets or audio modulation. Select values are zero-based indices in saved data; the UI shows labels. Ranges use the app’s stored units; controls marked as percentages may display a scaled value.
 
 The app registers **104 effects** across **15 categories**. Every category page includes each effect’s description, parameter defaults/ranges, native palette choices, and available starter presets.

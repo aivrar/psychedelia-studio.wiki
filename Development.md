@@ -1,5 +1,3 @@
-# Development
-
 ## Run and inspect
 
 The main runtime requires only a browser and the static files. Use the [Quick Start](https://github.com/aivrar/psychedelia-studio/wiki/Quick-Start) local server. Node is used for audits and documentation tooling, not production bundling. **Node 22+** provides the built-in WebSocket used by the capture helpers; this documentation pass ran on the installed Node runtime.

@@ -1,5 +1,3 @@
-# Screenshot Gallery
-
 These are actual renders and interface screenshots from Psychedelia Studio. No generated concept artwork is presented as app output. Scene captures use fixed time and seed, no Post FX/overlays, and disabled global reactions/parameter links unless a recipe says otherwise.
 
 ## Hero shot
@@ -22,7 +20,7 @@ These are actual renders and interface screenshots from Psychedelia Studio. No g
 
 ## Endless scene recipes
 
-See the illustrated [Endless Scenes tour](https://github.com/aivrar/psychedelia-studio/wiki/Endless-Scenes) for all eight images. Each scene is 1280×720 at time 8 with seed 0 and seed vector `[0.31, 0.61, 0.83, 0.21]`.
+See the illustrated [Endless Scenes tour](https://github.com/aivrar/psychedelia-studio/wiki/Endless-Scenes) for a selection of worlds. The robot screenshot appears in the [Robot Foundry guide](https://github.com/aivrar/psychedelia-studio/wiki/Robot-Foundry). Each scene is 1280×720 at time 8 with seed 0 and seed vector `[0.31, 0.61, 0.83, 0.21]`.
 
 | Image | Effect / preset |
 | --- | --- |
@@ -33,7 +31,7 @@ See the illustrated [Endless Scenes tour](https://github.com/aivrar/psychedelia-
 | [Crystal Geode](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/crystal-geode.png) | Opal Prism Voyage |
 | [Golden Hour Clouds](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/golden-hour-clouds.png) | Stormlight Cathedral |
 | [Planet Sunrise](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/planet-sunrise.png) | Neon Ring Odyssey |
-| [Robot Foundry](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/robot-foundry.png) | Neon Night Shift |
+| [Robot Foundry guide](https://github.com/aivrar/psychedelia-studio/wiki/Robot-Foundry) | Neon Night Shift |
 
 The five additional scene samples above use their default base controls at the same time/seed. Starter-preset overrides are captured in [capture-scenes.json](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/capture-scenes.json). Rendering can still vary slightly by GPU and driver; progressive and simulation effects need additional state considerations.
 

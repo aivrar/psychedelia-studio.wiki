@@ -1,5 +1,3 @@
-# Storage and Privacy
-
 The built-in studio runs in the browser without a project account or application backend. Its main code and Tone.js dependency are local files. Audio/image uploads are selected into the page for local use; they are not automatically uploaded to a project server by the built-in setup workflow.
 
 ## Where work lives

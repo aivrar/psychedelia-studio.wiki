@@ -1,5 +1,3 @@
-# Setups and Undo
-
 ## Named setups
 
 Open **Audio → Saved Setups**. Enter a name and press **Save**. Choose an existing entry and press **Load** to restore it. Saving with an existing name updates that saved entry. **Delete saved** removes the named entry while leaving the current scene available.

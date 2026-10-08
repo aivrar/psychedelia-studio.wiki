@@ -1,5 +1,3 @@
-# Fractals and Math
-
 Psychedelia Studio contains several different mathematical rendering approaches. Choose the family by the kind of motion or detail you want, then use its starter presets and parameter reference.
 
 ![Mandelbulb Flight](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/mandelbulb-flight.png)

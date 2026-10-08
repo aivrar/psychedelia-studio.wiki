@@ -1,5 +1,3 @@
-# Keyboard Shortcuts
-
 Press **?** in the app for its help panel. Shortcuts generally yield to focused text/select/input controls and are restricted while exports are locked.
 
 | Shortcut | Action |

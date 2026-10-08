@@ -1,5 +1,3 @@
-# Rendering and Recording
-
 **Use Render MP4 for a finished video with every requested frame. Use Live recording for a performance you are changing as it happens.** Both workflows are available.
 
 ![Render MP4 and output settings](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/render-mp4-cathedral.png)

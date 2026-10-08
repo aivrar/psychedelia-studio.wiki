@@ -1,5 +1,3 @@
-# Architecture
-
 Psychedelia Studio is a static HTML/CSS/JavaScript application using classic script globals. `index.html` establishes script order, then `src/app.js` initializes the workspace. There is no main-app bundler, dependency install, or server API.
 
 ## Runtime map

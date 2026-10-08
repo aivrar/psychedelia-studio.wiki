@@ -1,5 +1,3 @@
-# Beat Reactor
-
 Beat Reactor converts sound into continuous bands, hit pulses, tempo, and musical modulation. It can add global movement or drive individual effect, FX, and overlay controls.
 
 ![Beat Reactor controls](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/beat-reactor-nebula.png)

@@ -1,5 +1,3 @@
-# Psychedelia Studio
-
 ![Glow Lab wormhole — an actual Psychedelia Studio render](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/hero.png)
 
 Psychedelia Studio is a browser-based workspace for procedural visuals and music. Explore an effect, shape its palette and motion, connect it to sound, and record or render a finished video.

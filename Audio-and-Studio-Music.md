@@ -1,5 +1,3 @@
-# Audio and Studio Music
-
 The **Audio** tab brings together local setups, generated music, source selection, the Beat Reactor, and effect parameter links. Selecting an analysis source and starting its playback are separate actions.
 
 ![Studio music controls](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/audio-studio-clouds.png)

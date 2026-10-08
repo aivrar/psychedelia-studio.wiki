@@ -1,5 +1,3 @@
-# FX and Overlays
-
 **Post FX** transform the scene's image. **Overlays** add graphical content above it. Both expose beat links and separate shuffle controls.
 
 ## Post FX

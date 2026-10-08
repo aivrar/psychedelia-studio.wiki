@@ -1,5 +1,3 @@
-# Timeline
-
 Timeline sequences effect clips for live playback. Open it with **T** or the top toolbar button. It is separate from the direct Render MP4 workflow.
 
 ![Two effects arranged on the timeline](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/timeline.png)

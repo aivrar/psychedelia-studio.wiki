@@ -1,5 +1,3 @@
-# Endless Scenes
-
 The **Endless Scenes** category contains eight continuous environments. The separate **Endless Terrain** effect remains in its existing category and is also a useful starting point for flowing landscape motion.
 
 These scenes create their worlds procedurally. “Endless” describes sustained travel through generated or repeating structures; it does not mean an infinitely large unique stored map or unlimited numeric precision.
@@ -31,9 +29,9 @@ These scenes create their worlds procedurally. “Endless” describes sustained
 | --- | --- |
 | ![Opal Prism Voyage](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/crystal-geode.png) | ![Stormlight Cathedral](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/golden-hour-clouds.png) |
 
-| Planet Sunrise | Robot Foundry |
+| Planet Sunrise | Mandelbulb Flight (Fractals category) |
 | --- | --- |
-| ![Neon Ring Odyssey](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/planet-sunrise.png) | ![Neon Night Shift](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/robot-foundry.png) |
+| ![Neon Ring Odyssey](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/planet-sunrise.png) | ![Mandelbulb Flight](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/mandelbulb-flight.png) |
 
 ## Build a flowing shot
 

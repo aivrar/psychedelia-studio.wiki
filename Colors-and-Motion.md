@@ -1,5 +1,3 @@
-# Colors and Motion
-
 ## Choose a palette
 
 Many effects offer **Color Palette** or **Palette**. The menu starts with **Effect Originals**, followed by shared groups: psychedelic, neon, emotional, natural, fractal, scientific, and material-like color ramps as provided by the library. The [Palette Reference](https://github.com/aivrar/psychedelia-studio/wiki/Palette-Reference) lists all 71 shared entries with swatches.

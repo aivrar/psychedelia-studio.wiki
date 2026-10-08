@@ -1,5 +1,3 @@
-# Performance and Troubleshooting
-
 Start with a short, simple reproduction. Disable automatic shuffle, choose a known starter preset, and test at 720p before investigating a complex 4K composition.
 
 ## Preview performance controls

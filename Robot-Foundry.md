@@ -1,5 +1,3 @@
-# Robot Foundry
-
 Fly along an endless industrial avenue past dancing robots, factory towers, pipes, bridges, cranes, and smokestacks. Robot identities are seeded by world location so approaching machines keep their family and proportions as the camera travels.
 
 ![Robot Foundry — Neon Night Shift](https://raw.githubusercontent.com/wiki/aivrar/psychedelia-studio/images/robot-foundry.png)

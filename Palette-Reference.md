@@ -1,5 +1,3 @@
-# Palette Reference
-
 The **71 shared palettes** below are appended to effect controls that declare shared-palette support. Effect Originals remain first and vary by effect. Not every legacy effect exposes the shared library.
 
 [Choosing and tuning color](https://github.com/aivrar/psychedelia-studio/wiki/Colors-and-Motion) · [Effect-native palette lists](https://github.com/aivrar/psychedelia-studio/wiki/Effect-Catalog)
